@@ -1,0 +1,201 @@
+{
+  "nav": {
+    "features": "Features",
+    "employees": "AI Employees",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Get Started Free"
+  },
+  "hero": {
+    "title": "Hire Your Digital Team with",
+    "titleHighlight": "Artificial Intelligence",
+    "subtitle": "Accountants, marketers, and engineers powered by AI ready to serve your company 24/7. Save costs and increase productivity with smart employees who never need vacations.",
+    "cta": {
+      "primary": "Start Your Free Trial",
+      "secondary": "Watch Demo"
+    },
+    "features": {
+      "trial": "14-day free trial",
+      "noCard": "No credit card required",
+      "cancel": "Cancel anytime"
+    }
+  },
+  "features": {
+    "title": "Why Choose AI WorkForce?",
+    "subtitle": "A comprehensive platform that combines the best AI technologies to serve your business needs",
+    "items": {
+      "ai": {
+        "title": "Advanced AI",
+        "description": "We use the latest AI models from OpenAI, Google, and Claude to ensure the best results"
+      },
+      "specialized": {
+        "title": "Specialized Employees",
+        "description": "Each employee is trained in their specialty: accounting, marketing, engineering, customer service, and more"
+      },
+      "integration": {
+        "title": "Easy Integration",
+        "description": "Direct connection with your existing systems through a powerful and easy-to-use API"
+      },
+      "security": {
+        "title": "High Security",
+        "description": "Advanced encryption and complete isolation of your company data with full privacy guarantee"
+      },
+      "analytics": {
+        "title": "Smart Reports",
+        "description": "Detailed analytics of your digital employees' performance with actionable insights"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "Specialized support team and smart assistant ready to help you anytime"
+      }
+    }
+  },
+  "employees": {
+    "title": "Meet Your Digital Team",
+    "subtitle": "Specialized employees ready to work immediately",
+    "roles": {
+      "marketer": {
+        "name": "Digital Marketer",
+        "description": "Expert in social media and advertising campaigns",
+        "skills": ["Content Creation", "Campaign Management", "Data Analysis", "SEO"]
+      },
+      "accountant": {
+        "name": "Smart Accountant",
+        "description": "Specialist in account management and financial reports",
+        "skills": ["Invoice Generation", "Financial Reports", "Expense Tracking", "Taxes"]
+      },
+      "engineer": {
+        "name": "Software Engineer",
+        "description": "Expert in application development and solving technical problems",
+        "skills": ["Code Review", "Debugging", "Documentation", "Testing"]
+      },
+      "support": {
+        "name": "Customer Service Manager",
+        "description": "Specialist in customer service and problem solving",
+        "skills": ["Query Response", "Problem Solving", "Ticket Management", "Follow-up"]
+      },
+      "hr": {
+        "name": "HR Assistant",
+        "description": "Expert in human resources management and recruitment",
+        "skills": ["Recruitment", "Employee Management", "Training", "Policies"]
+      },
+      "analyst": {
+        "name": "Data Analyst",
+        "description": "Specialist in data analysis and insight extraction",
+        "skills": ["Data Analysis", "Reports", "Predictions", "Charts"]
+      }
+    }
+  },
+  "pricing": {
+    "title": "Plans for All Sizes",
+    "subtitle": "Start free and scale as your company grows",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "0",
+        "period": "monthly",
+        "description": "Perfect for testing and startups",
+        "features": [
+          "1 employee",
+          "50 messages per month",
+          "Email support",
+          "Basic customization"
+        ]
+      },
+      "pro": {
+        "name": "Professional",
+        "price": "149",
+        "period": "monthly",
+        "description": "Best for medium-sized companies",
+        "popular": true,
+        "features": [
+          "5 employees",
+          "5,000 messages per month",
+          "Priority support",
+          "API integration",
+          "Advanced analytics",
+          "Full customization"
+        ]
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Contact us",
+        "period": "",
+        "description": "Custom solutions for large companies",
+        "features": [
+          "Unlimited employees",
+          "Unlimited messages",
+          "Dedicated support",
+          "Private hosting",
+          "Live training",
+          "Guaranteed SLA"
+        ]
+      }
+    },
+    "popular": "Most Popular",
+    "cta": {
+      "start": "Start Now",
+      "contact": "Contact Us"
+    }
+  },
+  "cta": {
+    "title": "Ready to Transform Your Company?",
+    "subtitle": "Join thousands of companies using AI WorkForce to increase productivity and save costs",
+    "primary": "Start Your Free Trial Now",
+    "secondary": "Talk to an Expert"
+  },
+  "footer": {
+    "description": "The leading AI platform for hiring digital employees",
+    "sections": {
+      "product": {
+        "title": "Product",
+        "links": {
+          "features": "Features",
+          "employees": "Employees",
+          "pricing": "Pricing",
+          "api": "API"
+        }
+      },
+      "company": {
+        "title": "Company",
+        "links": {
+          "about": "About Us",
+          "blog": "Blog",
+          "careers": "Careers",
+          "contact": "Contact"
+        }
+      },
+      "support": {
+        "title": "Support",
+        "links": {
+          "help": "Help Center",
+          "docs": "Documentation",
+          "privacy": "Privacy Policy",
+          "terms": "Terms of Service"
+        }
+      }
+    },
+    "copyright": "All rights reserved."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "open": "Open",
+    "yes": "Yes",
+    "no": "No"
+  }
+}
+
